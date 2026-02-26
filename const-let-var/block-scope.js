@@ -1,8 +1,5 @@
 // Block scope example using let
 {
   let message = "Hi buddy";
-  console.log("Inside block:", message); // Hello buddy
+  console.log("Inside block:", message);
 }
-
-// Outside block
-// console.log(message); // ❌ Error → message not accessible outside block
