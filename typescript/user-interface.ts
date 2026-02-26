@@ -11,3 +11,4 @@ const user1: User = {
 };
 
 console.log(user1);
+export{};

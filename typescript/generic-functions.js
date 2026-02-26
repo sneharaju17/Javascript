@@ -3,4 +3,4 @@ function identity(arg) {
     return arg;
 }
 console.log(identity("Hi"));
-console.log(identity(133));
+console.log(identity(123));
