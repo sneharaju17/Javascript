@@ -5,3 +5,4 @@ function greet(name: string, greeting?: string): string {
 
 console.log(greet("Sneha"));            // Hello, Sneha
 console.log(greet("Sneha", "Hi"));      // Hi, Sneha
+export{};
