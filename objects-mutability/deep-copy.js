@@ -1,5 +1,5 @@
 // deep copy
-const original = {
+const ori = {
   name: "Sneha",
   age: 23,
   address: { city: "Chennai", pin: 600112 }
@@ -7,7 +7,7 @@ const original = {
 function deepCopy(obj) {
   return JSON.parse(JSON.stringify(obj));
 }
-const copied = deepCopy(original);
+const copied = deepCopy(ori);
 copied.address.city = "chidambaram";
-console.log("Original:", original);
+console.log("Ori:", ori);
 console.log("Copied:", copied);
