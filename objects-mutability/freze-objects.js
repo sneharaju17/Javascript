@@ -1,5 +1,5 @@
 // object freze
-const person = { name: "Thaslima", age: 20 };
+const person = { name: "ami", age: 20 };
 console.log("Before freeze:", person);
 Object.freeze(person);
 person.age = 21;

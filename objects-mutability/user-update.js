@@ -1,9 +1,9 @@
 // Create user object
 const user = {
   name: "Sneha",
-  age: 22,
+  age: 23,
   email: "sneha@example.com"
 };
 console.log("Original user:", user);
-user.age = 23;
+user.age = 21;
 console.log("After update:", user);

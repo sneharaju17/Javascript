@@ -1,7 +1,7 @@
 // deep copy
 const original = {
   name: "Sneha",
-  age: 22,
+  age: 23,
   address: { city: "Chennai", pin: 600112 }
 };
 function deepCopy(obj) {

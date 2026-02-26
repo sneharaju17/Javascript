@@ -1,4 +1,4 @@
-const original = { name: "Sneha", age: 22 };
+const original = { name: "Sneha", age: 23 };
 
 // Clone object
 const clone = { ...original };
