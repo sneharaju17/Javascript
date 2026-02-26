@@ -1,6 +1,6 @@
 # JavaScript & TypeScript Programming Question Bank
 
-## 1️⃣ JavaScript Basics Programs
+## JavaScript Basics Programs
 1. Check whether a number is even or odd.
 2. Reverse a string.
 3. Find the largest number in an array.
@@ -10,14 +10,14 @@
 
 ---
 
-## 2️⃣ var / let / const Practice
+## var / let / const Practice
 7. Show scope difference between var, let, and const.
 8. Demonstrate block scope using let.
 9. Show const object mutation.
 
 ---
 
-## 3️⃣ Objects & Mutability Programs
+## Objects & Mutability Programs
 10. Create a user object and update a property.
 11. Clone an object using spread operator.
 12. Freeze an object using Object.freeze().
@@ -25,7 +25,7 @@
 
 ---
 
-## 4️⃣ Functions & Arrow Functions
+## Functions & Arrow Functions
 14. Convert normal function into arrow function.
 15. Arrow function to add two numbers.
 16. Callback function example.
@@ -33,7 +33,7 @@
 
 ---
 
-## 5️⃣ Array Methods (map, filter, reduce)
+## Array Methods (map, filter, reduce)
 18. Use map() to double numbers.
 19. Use filter() to get even numbers.
 20. Use filter() to find users above 18.
@@ -42,7 +42,7 @@
 
 ---
 
-## 6️⃣ Looping Programs
+## Looping Programs
 23. Print numbers 1 to 50 using for loop.
 24. Print multiplication table.
 25. Sum numbers from 1 to N using while loop.
@@ -51,7 +51,7 @@
 
 ---
 
-## 7️⃣ ES Modules & CommonJS
+## ES Modules & CommonJS
 28. Export function using ES Modules.
 29. Import and use exported function.
 30. Create CommonJS module.
@@ -59,7 +59,7 @@
 
 ---
 
-## 8️⃣ TypeScript Programs
+## TypeScript Programs
 32. Typed function adding two numbers.
 33. Define User interface and create object.
 34. Create and use enum.
