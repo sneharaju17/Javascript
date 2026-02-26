@@ -19,13 +19,13 @@ function Example() {
 Example();
 // Block scope example using let
 {
-  let message = "Hi buddy";
+  let message = "Hi";
   console.log("Inside block:", message);
 }
 // const object mutation example
-const person = { name: "Sneha", age: 23 };
+const person = { name: "Sneha", age: 21 };
 console.log("Original object:", person);
-person.age = 21;
+person.age = 23;
 console.log("After mutation:", person);
 const numbers = [1, 2, 3];
 numbers.push(4);
