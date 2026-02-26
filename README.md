@@ -67,6 +67,3 @@
 36. Generic function in TypeScript.
 
 ---
-
-## 🚀 Goal
-This repository contains practice programs to strengthen JavaScript and TypeScript fundamentals.
