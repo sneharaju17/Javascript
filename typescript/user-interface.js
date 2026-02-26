@@ -1,5 +1,5 @@
 var user1 = {
     name: "Sneha",
-    age: 22,
+    age: 23,
 };
 console.log(user1);
